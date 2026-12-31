@@ -1,4 +1,4 @@
-   const SERVER_URL = "https://api.rekserver.dpdns.org";
+
    const SERVER2 = "https://rekserver.onrender.com";
         let socket;
         if (typeof io !== "undefined") {
