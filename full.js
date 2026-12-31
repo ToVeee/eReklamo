@@ -5,12 +5,7 @@
             socket = io(SERVER2);
             socket.on("connect", () => console.log("Connected to server."));
             socket.on("connect_error", (err) => console.log("Socket connection failed:", err.message));
-        }else{
-           socket = io(SERVER_URL);
-            socket.on("connect", () => console.log("Connected to server."));
-            socket.on("connect_error", (err) => console.log("Socket connection failed:", err.message));
         }
-
         const welcomePage = document.getElementById('welcomePage');
         const formPage = document.getElementById('formPage');
         const successPage = document.getElementById('successPage');
